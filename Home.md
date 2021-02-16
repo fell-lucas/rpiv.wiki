@@ -4,6 +4,8 @@ Este é um software para uma grande imobiliária que possui filiais em vários m
 # [Especificação de Requisitos](https://github.com/fell-lucas/rpiv/wiki/Especifica%C3%A7%C3%A3o-de-Requisitos)
 
 # Diagramas
+##  Arquitetura
+![Arquitetura Atual](https://i.ibb.co/ncRDchX/arquitetura.jpg)
 ## Classes
 ![Diagrama de Classes](https://i.ibb.co/0JMx1Cd/classes.png)
 ## Componentes
