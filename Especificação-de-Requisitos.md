@@ -30,9 +30,9 @@ dados, em cima de uma arquitetura microservices. O programa será um website cen
 
 Quanto às interfaces de software, o programa utilizará Linux para rodar os
 servidores, além de utilizar para a persistência de dados, bancos de dados relacionais
-através de postgresql.
+através do PostgreSQL.
 
-O programa se comunicará com o cliente e com os locatários e com a imobiliaria.
+O programa se comunicará com o cliente, com os locatários e com a imobiliária.
 
 O programa não será instalado na máquina do usuário, portanto, não precisará de
 espaço em disco. 500 megabytes é mais que o suficiente para o armazenamento do
@@ -67,25 +67,23 @@ rede e a comunicação com os serviços da receita federal e do SPC.
 
 ### Características de Usuário
 O sistema possui três principais perfis de usuário que são eles: o locador, que vai
-disponibilizar o seu imovel para ser alugado por alguém, o vendedor que semelhante ao
-locador irá disponibilizar o seu imovel a venda, o locatário que realizará a ação de
-locação, o comprador que irá adquirir um imovel, o fiador que se responsabilizará no caso
-de um possível não pagamento do aluguel, se encarregar a realizá-lo no lugar do
-locatário, e por fim o pesquisador que apenas só está de passagem no site buscando se
-informar sobre imóveis na área e que possivelmente possa se tornar outro perfil no
+disponibilizar o seu imóvel para ser alugado por alguém; o vendedor que, semelhante ao
+locador, irá disponibilizar o seu imóvel a venda; o locatário, que realizará a ação de
+locação; o comprador, que irá adquirir um imóvel; o fiador, que se responsabilizará no caso
+de um possível não pagamento do aluguel, se encarrega de realizá-lo no lugar do
+locatário; e, por fim, o pesquisador, que está apenas de passagem no site buscando se
+informar sobre imóveis na área e que, possivelmente, se tornará outro perfil no
 sistema.
-Os locatários, locadores, compradores e fiadores que utilizarem o sistema devem
+Os locatários, locadores, compradores e fiadores que utilizarem o sistema, devem
 possuir mais que dezoito anos de idade, ter conhecimento básico em interfaces para a
 utilização do software, juntamente com toda a documentação necessária. Já o
-pesquisador basta apenas possuir o acesso ao sistema.
+pesquisador, basta apenas possuir o acesso ao sistema.
 
 ### Limitações
-Uma da limitações é a falha do serviço de autenticação de usuários, pois sem ele a maior parte dos outros micros serviços ficariam inutilizáveis.
+Uma das limitações é a falha do serviço de autenticação de usuários pois, sem ele, a maior parte dos outros microsserviços ficariam inutilizáveis.
 
 ## Definições
 * Arquitetura Microsserviços: Uma arquitetura que estrutura o software em uma coleção de pequenos serviços que são fáceis de testar e manter.
-
-# Referências
 
 # Requisitos
 
@@ -102,8 +100,8 @@ descrição, endereço, situação, valor.
 * O sistema deve manter filiais com os seguintes dados: nome, endereço, estado,
 município, contato.
 * O sistema deve manter usuários com os seguintes dados: bairro, CEP, cidade,
-email, endereço, nome, UF.
-* O sistema deve manter corretores com os seguintes dados: bairro, CEP, CPF, email,
+e-mail, endereço, nome, UF.
+* O sistema deve manter corretores com os seguintes dados: bairro, CEP, CPF, e-mail,
 endereço, nome.
 * O sistema deve permitir o preenchimento de contrato.
 * O sistema deve permitir os usuários realizarem login no sistema.
@@ -130,7 +128,7 @@ Os requisitos de desempenho referem-se a como o sistema vai se comportar sobre
 determinadas cargas ou sobre diferentes situações para que o seu desempenho não seja
 comprometido ou que exista uma margem de aceitação.
 
-* O sistema deve suportar cinco mil usuários simultaneos.
+* O sistema deve suportar cinco mil usuários simultâneos.
 * O sistema deve processar as requisições em menos de dois segundos.
 * As requisições do sistema devem ser feitas de modo assíncrono.
 * O sistema deve conseguir processar quinhentas requisições por minuto em um
@@ -221,5 +219,3 @@ de maneira correta, e nenhum teste pode ser aplicado esta seção continua em ab
 * O programa não ocupará mais de 1 gigabyte de memória RAM.
 * O sistema da receita federal estará disponível pelo menos durante o dia.
 * O sistema do SPC estará disponível pelo menos durante o dia.
-
-## Acrônimos e abreviações
