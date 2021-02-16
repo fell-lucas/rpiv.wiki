@@ -32,8 +32,7 @@ Quanto às interfaces de software, o programa utilizará Linux para rodar os
 servidores, além de utilizar para a persistência de dados, bancos de dados relacionais
 através de postgresql.
 
-O programa se comunicará com o cliente e com outros servidores (filiais) que
-estejam online.
+O programa se comunicará com o cliente e com os locatários e com a imobiliaria.
 
 O programa não será instalado na máquina do usuário, portanto, não precisará de
 espaço em disco. 500 megabytes é mais que o suficiente para o armazenamento do
@@ -136,7 +135,6 @@ comprometido ou que exista uma margem de aceitação.
 * As requisições do sistema devem ser feitas de modo assíncrono.
 * O sistema deve conseguir processar quinhentas requisições por minuto em um
 período de pico.
-* O sistema deve funcionar em todas as filiais de modo igual.
 
 ## Requisitos de Usabilidade
 Os requisitos de usabilidade descrevem como o sistema deverá se comportar em
@@ -169,15 +167,15 @@ utilizando a interface.
 Os requisitos lógicos de banco de dados demonstram como o banco de dados
 deverá se comportar, no caso deste sistema utilizando a arquitetura “microservices”.
 
-* Cada filial deverá possuir um banco de dados independente.
+* Cada micro serviço deverá possuir um banco de dados.
 * As tabelas do banco de dados devem possuir nomes adequados e de fácil
 entendimento
 * Todas as tabelas devem possuir uma chave primária.
 * O banco de dados deve conseguir processar várias requisições simultâneas.
 * O banco de dados deve encriptar dados de grande importância como senhas ou
 informações pessoais.
-* Um banco de dados de uma filial pode se comunicar com o banco de dados de
-outra filial.
+* Um banco de dados de um micro serviço pode se comunicar com o banco de dados de
+outro micro serviço.
 
 
 ## Restrições de Design
