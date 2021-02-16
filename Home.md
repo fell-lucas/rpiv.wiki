@@ -1,12 +1,7 @@
 # Software de Imobiliária
 Este é um software para uma grande imobiliária que possui filiais em vários municípios pelo país.
 
-# Funcionalidades
-
-* Gerenciamento de imóveis
-* Visita Virtual
-* Autenticação
-* ChatBot
+# [Especificação de Requisitos](https://github.com/fell-lucas/rpiv/wiki/Especifica%C3%A7%C3%A3o-de-Requisitos)
 
 # Diagramas
 ## Classes
