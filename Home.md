@@ -8,10 +8,12 @@ Este é um software para uma grande imobiliária que possui filiais em vários m
 * Autenticação
 * ChatBot
 
+# Diagramas
+## Classes
+## Componentes
+## Implantação
+## Pacotes
+## Visão Geral
 
-# Arquitetura
-Para o desenvolvimento desse projeto escolhemos a arquitetura de **Microsserviço**
-
-[Colocar o diagrama da arquitetura aqui]
 
 
