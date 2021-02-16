@@ -66,7 +66,7 @@ rede e a comunicação com os serviços da receita federal e do SPC.
 * Suporte por chat
 
 ### Características de Usuário
-O sistema possui três principais perfis de usuário que são eles: o locador, que vai
+O sistema possui seis principais perfis de usuário, que são eles: o locador, que vai
 disponibilizar o seu imóvel para ser alugado por alguém; o vendedor que, semelhante ao
 locador, irá disponibilizar o seu imóvel a venda; o locatário, que realizará a ação de
 locação; o comprador, que irá adquirir um imóvel; o fiador, que se responsabilizará no caso
