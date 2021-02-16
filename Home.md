@@ -5,10 +5,15 @@ Este é um software para uma grande imobiliária que possui filiais em vários m
 
 # Diagramas
 ## Classes
+![Diagrama de Classes](https://i.ibb.co/0JMx1Cd/classes.png)
 ## Componentes
+![Diagrama de Componentes](https://i.ibb.co/W3krwmr/componentes.png)
 ## Implantação
+![Diagrama de Implantação](https://i.ibb.co/7NJ2nPZ/implanta-o.png)
 ## Pacotes
+![Diagrama de Pacotes](https://i.ibb.co/S05RsVv/pacotes.png)
 ## Visão Geral
+![Diagrama de Visão Geral](https://i.ibb.co/c3kDpnP/visao-Geral-Interacao-1.png)
 
 
 
