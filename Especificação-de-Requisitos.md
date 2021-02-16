@@ -169,8 +169,6 @@ utilizando a interface.
 Os requisitos lógicos de banco de dados demonstram como o banco de dados
 deverá se comportar, no caso deste sistema utilizando a arquitetura “microservices”.
 
-**[ATUALIZAR]**
-
 * Cada filial deverá possuir um banco de dados independente.
 * As tabelas do banco de dados devem possuir nomes adequados e de fácil
 entendimento
@@ -212,6 +210,18 @@ de um sistema para imobiliárias, possuindo imóveis espalhados por todo o país
 mantendo a integridade de seus dados, a organização e a disponibilidade. O sistema
 possui também correlações com softwares externos.
 
+# Verificação
+Como ainda não temos um software para verificar se os requisitos foram aplicados
+de maneira correta, e nenhum teste pode ser aplicado esta seção continua em aberto.
 
+# Apêndices
 
+## Suposições e Dependências
 
+* Linux é o sistema operacional utilizado na implementação do servidor.
+* O programa não ocupará mais de 500 megabytes no disco.
+* O programa não ocupará mais de 1 gigabyte de memória RAM.
+* O sistema da receita federal estará disponível pelo menos durante o dia.
+* O sistema do SPC estará disponível pelo menos durante o dia.
+
+## Acrônimos e abreviações
